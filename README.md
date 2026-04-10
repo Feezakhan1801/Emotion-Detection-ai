@@ -126,8 +126,8 @@ python realtime.py
 
 ## 📊 Model Performance
 
-* ✅ Training Accuracy: ~51%
-* ✅ Validation Accuracy: ~55%
+* ✅ Training Accuracy: ~80%
+* ✅ Validation Accuracy: ~78%
 * 📈 Improved using:
 
   * Data Augmentation
@@ -181,7 +181,7 @@ Aspiring AI/ML Engineer 🚀
 ## 📬 Connect With Me
 
 * LinkedIn: https://www.linkedin.com/in/feeza-pathan-35802826a/
-* GitHub: 
+* GitHub: https://github.com/Feezakhan1801
 
 ---
 
